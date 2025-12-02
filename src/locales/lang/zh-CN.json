@@ -1,0 +1,62 @@
+{
+  "common": {
+    "register": "注册",
+    "login": "登录"
+  },
+  "register": {
+    "title": "创建您的账户",
+    "subtitle": "免费且简单",
+    "labels": {
+      "name": "您的姓名",
+      "email": "电子邮件",
+      "password": "密码"
+    },
+    "placeholders": {
+      "name": "输入您的姓名",
+      "email": "输入您的电子邮件",
+      "password": "输入您的密码"
+    },
+    "helpText": {
+      "password": "至少需要8个字符"
+    },
+    "agreement": "创建账户即表示您同意我们的 {0} 和 {1}。",
+    "terms": "服务条款",
+    "privacy": "隐私政策",
+    "ssoPrompt": "或通过其他账户进行",
+    "footer": "已经有账户了？",
+    "successMessage": "账户创建成功！现在您可以登录了。"
+  },
+  "verifyEmail": {
+    "title": "请验证您的电子邮件",
+    "subtitle": "验证链接已发送至 {email}。请检查您的收件箱并点击链接以激活您的账户。",
+    "checkYourSpam": "找不到邮件？请检查您的垃圾邮件文件夹。",
+    "resendButton": "重新发送邮件",
+    "resendCooldown": "重新发送邮件（{seconds}秒）",
+    "resendSuccess": "新的验证邮件已成功发送。",
+    "verifyingTitle": "正在验证您的账户...",
+    "verifyingSubtitle": "请稍候。",
+    "verificationSuccessTitle": "电子邮件已验证！",
+    "verificationSuccessSubtitle": "您的账户已成功激活。现在您可以登录了。",
+    "verificationFailedTitle": "验证失败",
+    "verificationFailedSubtitle": "验证链接无效或已过期。请尝试重新发送邮件。",
+    "goToLogin": "前往登录"
+  },
+  "login": {
+    "title": "欢迎回来！",
+    "subtitle": "请登录您的账户",
+    "labels": {
+      "email": "工作邮箱",
+      "password": "密码"
+    },
+    "placeholders": {
+      "email": "请输入您的工作邮箱",
+      "password": "请输入您的密码"
+    },
+    "rememberMe": "记住我",
+    "forgotPassword": "忘记密码？",
+    "ssoPrompt": "或通过其他账户登录",
+    "footer": "还没有账户？",
+    "registerNow": "立即注册",
+    "successMessage": "登录成功，正在跳转..."
+  }
+}

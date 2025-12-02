@@ -1,0 +1,39 @@
+// 1. 导入我们之前定义的变量文件
+@use './variables';
+
+// 2. CSS Reset - 保证跨浏览器样式的一致性
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  // 设置一个基础字号，方便使用 rem 单位
+  font-size: 16px;
+}
+
+body {
+  font-family: variables.$font-family-main;
+  color: variables.$text-primary-color;
+  background-color: variables.$primary-background-color;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+// 3. 覆盖 Element Plus 的一些全局变量 (可选，用于深度定制)
+// 例如，修改主题色
+// :root {
+//   --el-color-primary: #{$primary-brand-color};
+// }
+
+// 4. 定义一些全局辅助类 (可选)
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}

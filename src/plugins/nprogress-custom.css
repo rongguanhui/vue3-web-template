@@ -1,0 +1,5 @@
+#nprogress .bar {
+  /* Use a CSS variable for the brand color, or hardcode it */
+  background: #4f46e5 !important; /* This is our primary brand blue */
+  height: 3px !important;
+}

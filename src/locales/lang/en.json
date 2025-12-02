@@ -1,0 +1,62 @@
+{
+  "common": {
+    "register": "Register",
+    "login": "Login"
+  },
+  "register": {
+    "title": "Create your account",
+    "subtitle": "It's free and easy",
+    "labels": {
+      "name": "Your name",
+      "email": "E-mail",
+      "password": "Password"
+    },
+    "placeholders": {
+      "name": "Enter your name",
+      "email": "Type your e-mail",
+      "password": "Type your password"
+    },
+    "helpText": {
+      "password": "Must be 8 characters at least"
+    },
+    "agreement": "By creating an account you agree to the {0}, and our {1}.",
+    "terms": "Terms and Conditions",
+    "privacy": "Privacy Policy",
+    "ssoPrompt": "or do it via other accounts",
+    "footer": "Already have an account?",
+    "successMessage": "Account created successfully! You can now log in."
+  },
+  "verifyEmail": {
+    "title": "Please verify your email",
+    "subtitle": "A verification link has been sent to {email}. Please check your inbox and click the link to activate your account.",
+    "checkYourSpam": "Can't find the email? Please check your spam folder.",
+    "resendButton": "Resend Email",
+    "resendCooldown": "Resend Email ({seconds}s)",
+    "resendSuccess": "A new verification email has been sent successfully.",
+    "verifyingTitle": "Verifying your account...",
+    "verifyingSubtitle": "Please wait a moment.",
+    "verificationSuccessTitle": "Email Verified!",
+    "verificationSuccessSubtitle": "Your account has been successfully activated. You can now log in.",
+    "verificationFailedTitle": "Verification Failed",
+    "verificationFailedSubtitle": "The verification link is invalid or has expired. Please try resending the email.",
+    "goToLogin": "Go to Login"
+  },
+  "login": {
+    "title": "Welcome back!",
+    "subtitle": "Please sign in to your account",
+    "labels": {
+      "email": "Work Email",
+      "password": "Password"
+    },
+    "placeholders": {
+      "email": "Enter your work email",
+      "password": "Enter your password"
+    },
+    "rememberMe": "Remember me",
+    "forgotPassword": "Forgot password?",
+    "ssoPrompt": "or login via other accounts",
+    "footer": "Don't have an account yet?",
+    "registerNow": "Register Now",
+    "successMessage": "Login successful. Redirecting..."
+  }
+}
